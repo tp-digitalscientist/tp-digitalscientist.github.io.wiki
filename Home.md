@@ -5,6 +5,6 @@ We are a bunch of people that likes to use computers for various aspects of scie
 Digital Scientists (or DiSc for short) is a project / work group than a social club, where members will be trained as experts and act as assistant trainers to conduct workshops for the rest of the school community. Focusing on 
 1. preparing students for the future digital workplace / economy in the industry contexts relevant to applied sciences
 1. engaging in digitalization-based research projects and development of educational materials as supplemental learning / enrichment, and
-1. participating in digitalization related competitions and events (such as [hackathons](https://en.wikipedia.org/wiki/Hackathon)) as means of enrichment and professional networking.
+1. participating in digitalization-related competitions and events (such as [hackathons](https://en.wikipedia.org/wiki/Hackathon)) as means of enrichment and professional networking.
 
 If this interests you, come and join us.
