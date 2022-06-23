@@ -1,0 +1,12 @@
+### Introduction 
+I am a lecturer in [Temasek Polytechnic](https://www.tp.edu.sg/home.html), an Honorary Director of [APBioNet](https://www.apbionet.org/asia-pacific-bioinformatics-network-ltd/), and co-founded the first synthetic biology company in Singapore. I co-founded PyCon Asia-Pacific as one of the three Python programming language conferences. I am also a current [Associate Editor](https://loop.frontiersin.org/people/619688/overview) of [Computational Genomics](https://www.frontiersin.org/journals/genetics/sections/computational-genomics) specialty section within [Frontiers in Genetics](https://www.frontiersin.org/journals/genetics), [Frontiers in Bioengineering and Biotechnology](https://www.frontiersin.org/journals/bioengineering-and-biotechnology), and [Frontiers in Plant Science](https://www.frontiersin.org/journals/plant-science); as well as Review Editor for [STEM Education](https://www.frontiersin.org/journals/education/sections/stem-education) in [Frontiers of Education](https://www.frontiersin.org/journals/education).
+
+### What interests you in digitalization of science?
+My interests in IT, then there was no digitalization of science, stems back in 1996 when I was choosing a polytechnic diploma to pursue - biotechnology or IT. Eventually, I decided that I needed a well-equipped laboratory for biotechnology - something that I cannot afford while a well-equipped laboratory for IT is really a good computer and I can afford it. Hence, I went for biotechnology and studied IT part-time. During my honours year, I had a chance to write my own codes to analyze data from my microarray experiments. I like it and also due to certain circumstances at the point in time, I decided to pursue a Ph.D. in bioinformatics. I like the whole idea that as a bioinformaticist, my laptop is my laboratory; and I wrote about this experiences ([here](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BTR16%5D%20Computational%20Biologist's%20Laboratory.pdf) and [here](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BTR17%5D%20PBL%20for%20Bioinformatics.pdf)). It has been a fruitful journey so far.
+
+### What do you hope to achieve in this group?
+
+
+### How can you be contacted?
+You can find me on my [website](https://github.com/mauriceling/mauriceling.github.io/wiki) or [Linkedin profile](http://sg.linkedin.com/in/mauriceling). I do have a [YouTube channel](https://www.youtube.com/user/mauriceling/videos) that is in need of subscribers.
+
