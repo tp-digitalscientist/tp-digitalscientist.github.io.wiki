@@ -1,18 +1,20 @@
-[17] Wee, YY, Kng, X, Sor, SX, Ling, MHT. 2022. Genome-Scale Metabolic Model-Based Reactome-Phenome Map of Synechocystis sp. PCC 6803, A Potential Biofuel Producer. Medicon Microbiology 1 (4): 02-08. [[PDF]()]
+[18] Wee, YY, Kng, X, Sor, SX, Ling, MHT. 2022. Genome-Scale Metabolic Model-Based Reactome-Phenome Map of Synechocystis sp. PCC 6803, A Potential Biofuel Producer. Medicon Microbiology 1 (4): 02-08. [[PDF]()]
 
-[16] Sor, SX, Wee, YY, Kng, X, Ling, MHT. 2022. A Systematic Scoping Review on the Current Applications of Environmental DNA (eDNA). EC Clinical and Medical Case Reports 5(4): 46-64. [[PDF]()]
+[17] Sor, SX, Wee, YY, Kng, X, Ling, MHT. 2022. A Systematic Scoping Review on the Current Applications of Environmental DNA (eDNA). EC Clinical and Medical Case Reports 5(4): 46-64. [[PDF]()]
 
-[15] Chua, MTE, Dumanglas, ABG, Ling, MHT. 2022. Gene Co-Expressions Cannot Predict Protein-Protein Interactions in Escherichia coli. EC Microbiology 18(3): 102-109. [[PDF]()]
+[16] Chua, MTE, Dumanglas, ABG, Ling, MHT. 2022. Gene Co-Expressions Cannot Predict Protein-Protein Interactions in Escherichia coli. EC Microbiology 18(3): 102-109. [[PDF]()]
 
-[14] Tan, FL, Kuan, ZJ, Amir-Hamzah, N, Kng, X, Wee, YY, Sor, SX, Ling, MHT. 2022. Significant Differences in Media Components and Predicted Growth Rates of 58 Escherichia coli Genome-scale Models. Acta Scientific Microbiology 5(2): 56-68. [[PDF]()]
+[15] Tan, FL, Kuan, ZJ, Amir-Hamzah, N, Kng, X, Wee, YY, Sor, SX, Ling, MHT. 2022. Significant Differences in Media Components and Predicted Growth Rates of 58 Escherichia coli Genome-scale Models. Acta Scientific Microbiology 5(2): 56-68. [[PDF]()]
 
-[13] Amir-Hamzah, N, Kuan, ZJ, Ling, MHT. 2022. Kinetic Models with Default Enzyme Kinetics from Genome-scale Models. Acta Scientific Computer Sciences 4(1): 59-63. [[PDF]()]
+[14] Amir-Hamzah, N, Kuan, ZJ, Ling, MHT. 2022. Kinetic Models with Default Enzyme Kinetics from Genome-scale Models. Acta Scientific Computer Sciences 4(1): 59-63. [[PDF]()]
 
-[12] Sim, KS, Ling, MHT. 2021. Installation and Documentation Evaluation of Recent (01 January 2020 to 15 February 2021) Chatbot Engines from Python Package Index (PyPI). Acta Scientific Computer Sciences 3(8): 38-43. [[PDF]()]
+[13] Sim, KS, Ling, MHT. 2021. Installation and Documentation Evaluation of Recent (01 January 2020 to 15 February 2021) Chatbot Engines from Python Package Index (PyPI). Acta Scientific Computer Sciences 3(8): 38-43. [[PDF]()]
 
-[11] Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2021. Coffee as a Potential Nutraceutical. EC Nutrition 16(3): 57-65. [[PDF]()]
+[12] Kuan, ZJ, Amir-Hamzah, N, Ling, MHT. 2021. Coffee as a Potential Nutraceutical. EC Nutrition 16(3): 57-65. [[PDF]()]
 
-[10] Kim, KD, Chua, SCH, Ling, MHT. 2021. Science/Education Portraits VII: Statistical Methods Used in 1081 Papers Published in Year 2020 Across 12 Life Science Journals Under BioMed Central. Acta Scientific Nutritional Health 5(3): 06-12. [[PDF]()]
+[11] Kim, KD, Chua, SCH, Ling, MHT. 2021. Science/Education Portraits VII: Statistical Methods Used in 1081 Papers Published in Year 2020 Across 12 Life Science Journals Under BioMed Central. Acta Scientific Nutritional Health 5(3): 06-12. [[PDF]()]
+
+[10] Kuan, ZJ, Ling, MHT. 2021. Core Genome of Poales, An Economically Important Order of Monocotyledons. EC Agriculture 7(2): 24-29. [[PDF]()]
 
 [9] Chua, SCH, Ling, MHT. 2021. Stop Codon Usage Varies on CDS Length, Nucleotide Compositions, and Peptide Instability in Six Escherichia coli Strains. EC Clinical and Medical Case Reports 4(2): 39-46. [[PDF]()]
 
