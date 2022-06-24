@@ -20,7 +20,7 @@
 
 [7] Cheong, KC, Hon, RYH, Sander, CJ, Ang, IZL, Foong, JH, Ling, MHT. 2020. A Simulation Study on the Effects of Media Composition on the Growth Rate of Escherichia coli MG1655 using iAF1260 Model. Acta Scientific Microbiology 3(8): 40-44. [[PDF]()]
 
-[6] Neo, CY, Ling, MHT. 2020. [Prevalence and Length of Open Reading Frames Vary Across Randomly Generated Sequences of Different Nucleotide Compositions.](https://github.com/mauriceling/mauriceling.github.io/wiki/Prevalence-and-Length-of-Open-Reading-Frames-Vary-Across-Randomly-Generated-Sequences-of-Different-Nucleotide-Compositions.) EC Microbiology 16(7): 72-78. [[PDF]()]
+[6] Neo, CY, Ling, MHT. 2020. Prevalence and Length of Open Reading Frames Vary Across Randomly Generated Sequences of Different Nucleotide Compositions. EC Microbiology 16(7): 72-78. [[PDF]()]
 
 [5] Teng, RSY, Kwang, JCY, Chin, ASQ, Sander, CJ, Ang, IZL, Foong, JH, Cheong, KC, Hon, RYH, Ling, MHT. 2020. Correlation Analysis on Transcriptomes from Published Human Skin Studies Show Variations between Control Samples.) EC Clinical and Medical Case Reports 3(6): 143-146. [[PDF]()]
 
