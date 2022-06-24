@@ -4,3 +4,5 @@
 1. [[Compartment and Process Modelling in Epidemiology]] (2022 - current): To examine the impact of compartments and process flows in epidemiological modelling.
 
 1. [[Corpus and Chatbot Development]] (2022 - current): To develop conversational corpora for chatbot creation / development, and to evaluate / advance the development of chatbot engines.
+
+1. [[Statistics in Python (SiPy)]] (2022 - current): To build Python-based statistical graphical user interface for R/Python.
