@@ -4,6 +4,8 @@
 
 [[Events]]
 
-[[Our Work]]
+[[Projects]]
+
+[[Publications]]
 
 [Contact us](mailto:tp.digitalscientist@gmail.com)
