@@ -7,5 +7,5 @@ My interests in digitalisation of science, begun in one of the module I had in m
 ### What do you hope to achieve in this group?
 I really want to continue to learn more and have deeper insights to the different models used in bioinformatics through digitalization of science. Moreover, it is also great to build meaningful bonds with the peers and educators along the journey I am undertaking. I am electrified to learning more from everyone!
 
-How can you be contacted?
+### How can you be contacted?
 I can be contacted through [telegram](https://t.me/Bravoteam88) or [Linkedin](https://www.linkedin.com/in/alexander-tang-yu-923891187).
