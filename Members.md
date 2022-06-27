@@ -3,9 +3,10 @@
 1. Advisor (preformation - now): [[MIAO Huang]]
 1. Member (2022 - now): [[CHOY Jun Wei]]
 1. Member (2022 - now): [[Marcus CHUA Tong En]]
+1. Member (2022 - now): [[Bryan SIM Jing Heng]]
 1. Member (2022 - now): [[Kar Hui TAN]]
-1. Member (2022 - now): [[Alexander TANG]]
-1. Member (2022 - now): [[Ezenn TAY]]
+1. Member (2022 - now): [[Alexander TANG Yu]]
+1. Member (2022 - now): [[Ezenn TAY Yixuan]]
 1. Member (2022 - now): [[Sean YAP Soon Kiat]]
 
 ### Alumni
