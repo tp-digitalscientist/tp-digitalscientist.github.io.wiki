@@ -5,6 +5,7 @@
 1. Member (2022 - now): [[Marcus CHUA Tong En]]
 1. Member (2022 - now): [[Bryan SIM Jing Heng]]
 1. Member (2022 - now): [[Kar Hui TAN]]
+1. Member (2022 - now): [[LIM Junyie]]
 1. Member (2022 - now): [[Nicholas TAN Teng Feng]]
 1. Member (2022 - now): [[Alexander TANG Yu]]
 1. Member (2022 - now): [[Ezenn TAY Yixuan]]
