@@ -2,6 +2,7 @@
 1. Advisor (preformation - now): [[Maurice LING]]
 1. Advisor (preformation - now): [[MIAO Huang]]
 1. Member (2022 - now): [[CHOY Jun Wei]]
+1. Member (2022 - now): [[Marcus CHUA Tong En]]
 1. Member (2022 - now): [[Kar Hui TAN]]
 1. Member (2022 - now): [[Alexander TANG]]
 1. Member (2022 - now): [[Ezenn TAY]]
