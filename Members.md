@@ -4,6 +4,7 @@
 1. Member (2022 - now): [[Kar Hui TAN]]
 1. Member (2022 - now): [[Alexander TANG]]
 1. Member (2022 - now): [[Ezenn TAY]]
+1. Member (2022 - now): [[Sean YAP Soon Kiat]]
 
 ### Alumni
 1. Member (2022): [[WONG Kwok Ming]]
