@@ -1,18 +1,18 @@
 ### Current Members
-1. Advisor (preformation - now): [[Maurice LING]]
-1. Advisor (preformation - now): [[MIAO Huang]]
-1. Member (2022 - now): [[CHOY Jun Wei]]
-1. Member (2022 - now): [[Marcus CHUA Tong En]]
-1. Member (2022 - now): [[Bryan SIM Jing Heng]]
-1. Member (2022 - now): [[Kylie Soon Kai Lin]]
-1. Member (2022 - now): [[Kar Hui TAN]]
-1. Member (2022 - now): [[LIM Junyie]]
-1. Member (2022 - now): [[Nicholas TAN Teng Feng]]
-1. Member (2022 - now): [[Jensen TAN Zhi Hui]]
-1. Member (2022 - now): [[Alexander TANG Yu]]
-1. Member (2022 - now): [[Ezenn TAY Yixuan]]
-1. Member (2022 - now): [[Sean YAP Soon Kiat]]
-1. Member (2022 - now): [[Jayden ZHANG Jiaqi]]
+1. [[Maurice LING]]; Advisor (preformation - now)
+1. [[MIAO Huang]]; Advisor (preformation - now)
+1. [[CHOY Jun Wei]]; Member (2022 - now)
+1. [[Marcus CHUA Tong En]]; Member (2022 - now)
+1. [[Bryan SIM Jing Heng]]; Member (2022 - now)
+1. [[Kylie Soon Kai Lin]]; Member (2022 - now)
+1. [[Kar Hui TAN]]; Member (2022 - now)
+1. [[LIM Junyie]]; Member (2022 - now)
+1. [[Nicholas TAN Teng Feng]]; Member (2022 - now)
+1. [[Jensen TAN Zhi Hui]]; Member (2022 - now)
+1. [[Alexander TANG Yu]]; Member (2022 - now)
+1. [[Ezenn TAY Yixuan]]; Member (2022 - now)
+1. [[Sean YAP Soon Kiat]]; Member (2022 - now)
+1. [[Jayden ZHANG Jiaqi]]; Member (2022 - now)
 
 ### Alumni
-1. Member (2022): [[WONG Kwok Ming]]
+1. [[WONG Kwok Ming]]; Member (2022)
