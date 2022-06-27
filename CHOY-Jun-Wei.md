@@ -1,0 +1,8 @@
+### Introduction
+I am a Year 1 TP full time student studying Chemical Engineering. I am profoundly immersed and absorbed into the context of applied sciences so it has motivated me to use my passion to investigate and discover new scientific knowledge.
+
+### What interests u in digitalisation of science?
+DiAS lessons added a new touch to my lifestyles as I could incorporate digital information seamlessly and readily when I’m completing my assignments or handling project works. It is a very pertinent and relevant aspect in my daily lives and future works(financial inclusion and digital connectivity) as I love to utilise data and structure it into beautiful diagrams and models with the help of advanced technology. Collating data and doing research is something I’m very innately very passionate in so with no doubt I’m down to learn and strengthen my raw skills to further improve and develop on my potential.
+
+### What do you hope to achieve in this group?
+I hope to achieve more confidence in managing and collating data and explore different ways to create iconic models and unearth the charisma and the significant value behind these charts and models. Besides, I want to use digitalisation as a way to motivate others since it’s a natural phenomenon in our day and age. Adding on, participating in projects and competitions will help to further ingrain core values and enrich my knowledge and experience so it will further give me insights on how to ace in digitalisation.
