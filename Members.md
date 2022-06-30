@@ -12,6 +12,7 @@
 1. [[Alexander TANG Yu]]; Member (2022 - now)
 1. [[Ezenn TAY Yixuan]]; Member (2022 - now)
 1. [[Sean YAP Soon Kiat]]; Member (2022 - now)
+1. [[YENG Yongjun]]; Member (2022 - now)
 1. [[Ramona YUEN Xin Meng]]; Member (2022 - now)
 1. [[Jayden ZHANG Jiaqi]]; Member (2022 - now)
 
