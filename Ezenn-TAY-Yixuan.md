@@ -1,4 +1,4 @@
-Introduction
+### Introduction
 I am Ezenn, a year 1 student in Temasek Polytechnic studying Chemical Engineering.
 
 ### What interests me in digitalization of science?
