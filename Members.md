@@ -7,6 +7,7 @@
 1. [[Kylie Soon Kai Lin]]; Member (2022 - now)
 1. [[Kar Hui TAN]]; Member (2022 - now)
 1. [[LIM Junyie]]; Member (2022 - now)
+1. [[SIM Wen Xi Agnes]]; Member (2022 - now)
 1. [[Nicholas TAN Teng Feng]]; Member (2022 - now)
 1. [[Jensen TAN Zhi Hui]]; Member (2022 - now)
 1. [[Alexander TANG Yu]]; Member (2022 - now)
