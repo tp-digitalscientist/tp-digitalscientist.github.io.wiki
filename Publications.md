@@ -1,3 +1,5 @@
 _Although we consider May 2022 as the formation date for Digital Scientists, several [[publications prior to June 2022]] had subscribed to its philosophy (i.e., [our computers / laptops are our own personal laboratory](https://github.com/mauriceling/mauriceling.github.io/blob/master/abstracts_and_technical_reports/%5BTR16%5D%20Computational%20Biologist's%20Laboratory.pdf))._ These publications form the basis of our confidence as we move ahead with the following publications published on and after May 2022:
 
+[2] Sim, BJH, Wong, KM, Ling, MHT. 2022. Metabolite Overproduction Potential of Saccharomyces cerevisiae S288C Explored Using Its Genome-Scale Metabolic Model, iMM904. EC Microbiology 18(7): 46-51. [[PDF](https://github.com/tp-digitalscientist/tp-digitalscientist.github.io/blob/main/publications/%5B2%5D%20iMM904%20Overproduction.pdf)]
+
 [1] Tang, AY, Ling, MHT. 2022. Relapse Processes are Important in Modelling Drug Epidemic. Acta Scientific Medical Sciences 6(6): 177-182. [[PDF](https://github.com/mauriceling/tp-digitalscientist.github.io/blob/main/publications/%5B1%5D%20Relapse%20in%20Drug%20Epidemic%20Model.pdf)]
