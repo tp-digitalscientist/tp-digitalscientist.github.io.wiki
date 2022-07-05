@@ -3,6 +3,7 @@
 1. [[MIAO Huang]]; Advisor (preformation - now)
 1. [[CHOY Jun Wei]]; Member (2022 - now)
 1. [[Marcus CHUA Tong En]]; Member (2022 - now)
+1. [[LIAW Yi Xuan]]; Member (2022 - now)
 1. [[Bryan SIM Jing Heng]]; Member (2022 - now)
 1. [[Kylie Soon Kai Lin]]; Member (2022 - now)
 1. [[Kar Hui TAN]]; Member (2022 - now)
